@@ -1,10 +1,8 @@
-# Python e-commerece data-analysis
-
 # 🛒 Python E-Commerce Analysis
 
-> An end-to-end e-commerce data analysis project using Python, Pandas, NumPy, Matplotlib, and Seaborn.
+>This is an end-to-end e-commerce data analysis project using Python  their libraries and dependecies like (Pandas, NumPy, Matplotlib, and Seaborn).
 
----
+----------------------------
 
 ## 📌 Project Status
 
@@ -12,7 +10,7 @@
 
 This project is being developed as an end-to-end e-commerce data analysis project, starting from project setup and data acquisition through data analysis, visualization, business insights, and final documentation.
 
----
+---------------------------
 
 ## 🎯 Project Objective
 
