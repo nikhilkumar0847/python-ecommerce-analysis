@@ -1,42 +1,24 @@
-# ==============================
 # Virtual Environment
-# ==============================
-
 .venv/
 venv/
 
-# ==============================
 # Python Cache
-# ==============================
-
 __pycache__/
 *.pyc
 *.pyo
 *.pyd
 
-# ==============================
 # Environment / Secrets
-# ==============================
-
 .env
 .env.*
 
-# ==============================
-# Jupyter Notebook
-# ==============================
-
+# Jupyter
 .ipynb_checkpoints/
 
-# ==============================
-# Raw & Processed Data
-# ==============================
-
+# Data
 data/raw/*
 data/processed/*
 
-# ==============================
 # Generated Outputs
-# ==============================
-
 outputs/charts/*
 outputs/reports_and_informations/*

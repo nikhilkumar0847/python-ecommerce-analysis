@@ -1,4 +1,6 @@
-#  The libraries used to make a e_commerce_data more valuable for this project
+#  Python E-commerece Data_Analysis
+
+#  The libraries and the dependecies for the acquistion, cleaning and the analysis of the data.
 
 pandas
 numpy
