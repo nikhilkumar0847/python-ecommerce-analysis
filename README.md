@@ -12,7 +12,7 @@ This project is being developed as an end-to-end e-commerce data analysis projec
 
 ---------------------------
 
-## 🎯 Project Objective
+## Project Objective
 
 The objective of this project is to analyze e-commerce data and extract meaningful business insights related to:
 
@@ -45,8 +45,8 @@ Phase 2 — Data acquistion, cleaning and transformation
 
 Status: In Progress 
 
-[ ] Dataset acquisition
-[ ] Data inspection
+[✓] Dataset acquisition
+[✓] Data inspection
 [ ] Data cleaning
 [ ] Data preparation
 [ ] Exploratory Data Analysis
@@ -58,7 +58,7 @@ Status: In Progress
 
 The final goal is to transform raw e-commerce data into meaningful analysis, visualizations, and actionable business insights.
 
----
+------------------
 
 ## 🛠️ Tech Stack
 
@@ -72,7 +72,7 @@ The final goal is to transform raw e-commerce data into meaningful analysis, vis
 - **Git**
 - **GitHub**
 
----
+-------------------
 
 ## 📂 Project Structure
 
@@ -94,3 +94,4 @@ python_e-commerce_analysis/
 ├── .gitignore
 ├── requirements.txt
 └── README.md
+

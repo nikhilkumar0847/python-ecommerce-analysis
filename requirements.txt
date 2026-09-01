@@ -1,6 +1,6 @@
 #  Python E-commerece Data_Analysis
 
-#  The libraries and the dependecies for the acquistion, cleaning and the analysis of the data.
+#  The libraries and the dependecies for the acquistion, cleaning, tranformation and the analysis of the data.
 
 pandas
 numpy
