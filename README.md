@@ -47,8 +47,8 @@ Status: In Progress
 
 [✓] Dataset acquisition
 [✓] Data inspection
-[ ] Data cleaning
-[ ] Data preparation
+[✓] Data cleaning
+[->] Data preparation
 [ ] Exploratory Data Analysis
 [ ] Business analysis
 [ ] Business insights
