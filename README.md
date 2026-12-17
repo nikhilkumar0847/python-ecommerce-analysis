@@ -193,16 +193,16 @@ Pandas, validated joins and pre-aggregation techniques.
 
 All 10 planned EDA steps have been completed.
 
-- [x] Environment setup and library configuration
-- [x] Data loading and initial inspection
-- [x] Descriptive statistical analysis
-- [x] Univariate analysis
-- [x] Bivariate analysis
-- [x] Multivariate, correlation and outlier analysis
-- [x] Sales, product and seller performance analysis
-- [x] Customer behavior and payment analysis
-- [x] Delivery, geographical and satisfaction analysis
-- [x] Key business findings and EDA summary
+- [✓] Environment setup and library configuration
+- [✓] Data loading and initial inspection
+- [✓] Descriptive statistical analysis
+- [✓] Univariate analysis
+- [✓] Bivariate analysis
+- [✓] Multivariate, correlation and outlier analysis
+- [✓] Sales, product and seller performance analysis
+- [✓] Customer behavior and payment analysis
+- [✓] Delivery, geographical and satisfaction analysis
+- [✓] Key business findings and EDA summary
 
 ----------------
 
@@ -333,15 +333,5 @@ The upcoming analytical stages will focus on:
 - Geographical sales distribution
 - Business KPI development
 - Actionable business recommendations
-
----
-
-## 📜 Data Source and Licensing
-
-The original dataset is provided by Olist through
-Kaggle under the CC BY-NC-SA 4.0 license.
-
-Refer to the original dataset page for licensing
-conditions before redistributing the data.
 
 ------------------------------------------------
