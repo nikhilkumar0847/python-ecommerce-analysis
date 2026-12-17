@@ -1,0 +1,10 @@
+Validation Check,Invalid Records,Validation Passed
+Invalid order months,0,True
+Invalid order quarters,0,True
+Invalid order hours,0,True
+Negative valid delivery duration,0,True
+Negative valid estimated delivery duration,0,True
+Invalid freight percentage,0,True
+Negative customer order counts,0,True
+Invalid review scores,0,True
+Invalid geographical distances,0,True

@@ -108,18 +108,17 @@ Dataset Source:
 - [✓] Geographical data aggregation
 - [✓] Data reconciliation checks
 - [✓] Cleaned dataset export
-- [→] Data preparation and integration
-- [ ] Dataset merging
-- [ ] Referential integrity validation
-- [ ] Business-focused feature engineering
-- [ ] Exploratory Data Analysis (EDA)
+- [✓] Data preparation and integration
+- [✓] Dataset merging
+- [✓] Referential integrity validation
+- [✓] Business-focused feature engineering
+- [->] Exploratory Data Analysis (EDA)
 - [ ] Business KPI calculations
 - [ ] Customer segmentation
 - [ ] Business analysis
 - [ ] Business insights and recommendations
 - [ ] Data visualization
 - [ ] Reports and documentation
-- [ ] Final GitHub portfolio
 
 The final goal is to transform raw e-commerce data
 into reliable analytical datasets, meaningful
@@ -154,6 +153,34 @@ datasets:
 - Cleaned data export
 
 -----------------------------------------
+
+
+## 🔗 Data Preparation and Integration
+
+Integrated nine relational e-commerce datasets using
+Pandas, validated joins and pre-aggregation techniques.
+
+### Analytical Master Datasets
+
+| Dataset | Granularity | Purpose |
+|---|---|---|
+| orders_master.csv | One row per order | Order-level business analysis |
+| order_items_master.csv | One row per order item | Product and seller analysis |
+
+### Integration Techniques
+
+- Schema validation
+- Primary and composite key validation
+- Relationship cardinality analysis
+- Referential integrity checks
+- Data aggregation and reconciliation
+- Validated left joins
+- Business-focused feature engineering
+- Haversine distance calculation
+- Automated data quality checks
+- Analytical dataset export
+
+-------------------
 
 ## 📁 Processed Datasets
 

@@ -1,0 +1,9 @@
+Dataset,Key Columns,Total Records,Missing Keys,Duplicate Keys
+Orders,order_id,99441,0,0
+Customers,customer_id,99441,0,0
+Order Items,"order_id, order_item_id",112650,0,0
+Order Payments,"order_id, payment_sequential",103886,0,0
+Products,product_id,32951,0,0
+Sellers,seller_id,3095,0,0
+Geolocation,geolocation_zip_code_prefix,19011,0,0
+Category Translation,product_category_name,71,0,0

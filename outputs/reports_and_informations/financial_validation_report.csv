@@ -1,0 +1,7 @@
+Metric,Original Value,Integrated Value,Difference,Validation Passed
+Product Value - Orders Master,13591643.7,13591643.7,0.0,True
+Product Value - Items Master,13591643.7,13591643.7,0.0,True
+Freight Value - Orders Master,2251909.54,2251909.54,0.0,True
+Freight Value - Items Master,2251909.54,2251909.54,0.0,True
+Payment Value - Orders Master,16008872.120000001,16008872.120000001,0.0,True
+Total Order Value,15843553.24,15843553.24,0.0,True

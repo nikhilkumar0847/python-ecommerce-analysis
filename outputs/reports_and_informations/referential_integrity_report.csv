@@ -1,0 +1,10 @@
+Source Dataset,Reference Dataset,Joining Key,Total Records,Matched Records,Unmatched Records,Missing Keys,Match Percentage
+Orders,Customers,customer_id,99441,99441,0,0,100.0
+Order Items,Orders,order_id,112650,112650,0,0,100.0
+Order Payments,Orders,order_id,103886,103886,0,0,100.0
+Order Reviews,Orders,order_id,99224,99224,0,0,100.0
+Order Items,Products,product_id,112650,112650,0,0,100.0
+Order Items,Sellers,seller_id,112650,112650,0,0,100.0
+Products,Category Translation,product_category_name,32951,32328,13,610,98.11
+Customers,Geolocation,customer_zip_code_prefix,99441,99162,279,0,99.72
+Sellers,Geolocation,seller_zip_code_prefix,3095,3088,7,0,99.77

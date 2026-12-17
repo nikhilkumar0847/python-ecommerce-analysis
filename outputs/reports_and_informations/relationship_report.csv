@@ -1,0 +1,10 @@
+Left Dataset,Left Key,Right Dataset,Right Key,Relationship
+Orders,customer_id,Customers,customer_id,One-to-One
+Orders,order_id,Order Items,order_id,One-to-Many
+Orders,order_id,Order Payments,order_id,One-to-Many
+Orders,order_id,Order Reviews,order_id,One-to-Many
+Order Items,product_id,Products,product_id,Many-to-One
+Order Items,seller_id,Sellers,seller_id,Many-to-One
+Products,product_category_name,Category Translation,product_category_name,Many-to-One
+Customers,customer_zip_code_prefix,Geolocation,geolocation_zip_code_prefix,Many-to-One
+Sellers,seller_zip_code_prefix,Geolocation,geolocation_zip_code_prefix,Many-to-One

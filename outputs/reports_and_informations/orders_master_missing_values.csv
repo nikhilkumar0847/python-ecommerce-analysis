@@ -1,0 +1,26 @@
+Column,Missing Values,Missing Percentage
+order_delivered_customer_date,2965,2.98
+delivery_delay_days,2965,2.98
+delivery_days,2965,2.98
+order_delivered_carrier_date,1783,1.79
+total_freight_value,775,0.78
+unique_sellers,775,0.78
+unique_products,775,0.78
+total_product_value,775,0.78
+total_items,775,0.78
+freight_percentage,775,0.78
+payment_value_difference,776,0.78
+total_order_value,775,0.78
+minimum_review_score,768,0.77
+latest_review_timestamp,768,0.77
+review_count,768,0.77
+maximum_review_score,768,0.77
+average_review_score,768,0.77
+customer_lat,279,0.28
+customer_location_count,279,0.28
+customer_lng,279,0.28
+order_approved_at,160,0.16
+max_payment_installments,1,0.0
+unique_payment_methods,1,0.0
+payment_count,1,0.0
+total_payment_value,1,0.0

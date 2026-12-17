@@ -1,0 +1,11 @@
+Validation Check,Passed,Status
+Order record count preserved,True,PASSED
+Order item record count preserved,True,PASSED
+Order identifiers preserved,True,PASSED
+Order item identifiers preserved,True,PASSED
+Order primary keys unique,True,PASSED
+Order item composite keys unique,True,PASSED
+No missing order keys,True,PASSED
+No missing order item keys,True,PASSED
+Financial reconciliation passed,True,PASSED
+Engineered feature validation passed,True,PASSED
