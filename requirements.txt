@@ -1,10 +1,21 @@
-#  Python E-commerece Data_Analysis
+# Python E-Commerce Data Analysis
 
-#  The libraries and the dependecies for the acquistion, cleaning, tranformation and the analysis of the data.
+# Dependencies for data acquisition, cleaning, transformation,
+# integration, analysis, visualization and business reporting.
 
+# Data Processing and Analysis
 pandas
 numpy
+
+# Data Visualization
 matplotlib
 seaborn
+
+# Interactive Development
 jupyter
+
+# Excel File Handling
 openpyxl
+
+# Image Processing and Chart Verification
+Pillow

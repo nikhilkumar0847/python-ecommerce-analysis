@@ -1,15 +1,12 @@
 # 🛒 Python E-Commerce Analysis
 
-> An end-to-end e-commerce data analysis project using Python
-> and its libraries, including Pandas, NumPy, Matplotlib,
-> and Seaborn, to transform raw data into actionable
-> business insights.
+> An end-to-end e-commerce data analysis project using Python and its libraries, including Pandas, NumPy, Matplotlib, and Seaborn, to transform raw data into actionable business insights.
 
 ---
 
 ## 📌 Project Status
 
-🚧 **Currently in Development**
+✅ **Project Completed**
 
 ✅ Project Setup Completed
 
@@ -21,23 +18,23 @@
 
 ✅ Data Transformation and Validation Completed
 
-✅ Exploratory Data Analysis (EDA) Completed
+✅ Exploratory Data Analysis (EDA) Completed — 10/10 Steps
 
 ✅ Business KPI Calculations Completed
 
-This project is being developed as an end-to-end
-e-commerce data analysis solution, covering data
-acquisition, cleaning, transformation, integration,
-exploratory data analysis, business insights,
-visualization, and final documentation.
+✅ Customer Segmentation and Business Analysis Completed
+
+✅ Data Visualization Completed — 8 Charts
+
+✅ Reports and Documentation Completed
+
+This project covers the complete e-commerce data analysis process, from acquiring and cleaning the data to analyzing business performance, creating visualizations, and preparing the final reports.
 
 ---
 
 ## 🎯 Project Objective
 
-The objective of this project is to analyze real-world
-e-commerce data and extract meaningful business insights
-related to:
+The objective of this project is to analyze real-world e-commerce data and extract meaningful business insights related to the following areas.
 
 - Customer behavior and purchasing patterns
 - Orders and sales performance
@@ -55,11 +52,7 @@ related to:
 
 ## 📊 Dataset Information
 
-This project uses the Brazilian E-Commerce Public
-Dataset by Olist.
-
-Dataset Source:
-[Brazilian E-Commerce Dataset — Kaggle](https://www.kaggle.com/datasets/olistbr/brazilian-ecommerce)
+This project uses the [Brazilian E-Commerce Public Dataset by Olist](https://www.kaggle.com/datasets/olistbr/brazilian-ecommerce) from Kaggle.
 
 | No. | Dataset | Cleaning Status |
 |---|---|---|
@@ -73,9 +66,9 @@ Dataset Source:
 | 08 | Geolocation | ✅ Completed |
 | 09 | Product Category Translation | ✅ Completed |
 
-**Total Datasets:** 9
+**Total Datasets — 9**
 
-**Data Cleaning Progress:** 100%
+**Data Cleaning Progress — 100%**
 
 ---
 
@@ -83,22 +76,22 @@ Dataset Source:
 
 ### Phase 1 — Project Setup
 
-**Status: ✅ Completed**
+**Status — ✅ Completed**
 
 - [✓] Project structure
 - [✓] Virtual environment
 - [✓] Python verification
 - [✓] Requirements setup
-- [✓] Dependencies installation
+- [✓] Dependency installation
 - [✓] Package verification
 - [✓] Jupyter verification
-- [✓] .gitignore configuration
+- [✓] `.gitignore` configuration
 - [✓] Git initialization
 - [✓] GitHub repository configuration
 
 ### Phase 2 — Data Processing, Analysis & Outputs
 
-**Status: 🔄 In Progress**
+**Status — ✅ Completed**
 
 - [✓] Dataset acquisition
 - [✓] Data inspection
@@ -123,20 +116,14 @@ Dataset Source:
 - [✓] Customer segmentation
 - [✓] Business analysis
 - [✓] Business insights and recommendations
-- [ ] Data visualization
-- [ ] Reports and documentation
-
-The final goal is to transform raw e-commerce data
-into reliable analytical datasets, meaningful
-visualizations, and actionable business insights.
+- [✓] Data visualization
+- [✓] Reports and documentation
 
 ---
 
-##  Data Cleaning and Transformation
+## 🧹 Data Cleaning and Transformation
 
-The following data cleaning and transformation
-techniques have been implemented across the nine
-datasets:
+The following data cleaning and transformation techniques were applied across the nine datasets.
 
 - Missing value identification and handling
 - Duplicate record detection
@@ -158,20 +145,18 @@ datasets:
 - Data reconciliation checks
 - Cleaned data export
 
------------------------------------------
-
+---
 
 ## 🔗 Data Preparation and Integration
 
-Integrated nine relational e-commerce datasets using
-Pandas, validated joins and pre-aggregation techniques.
+I integrated nine relational e-commerce datasets using Pandas. I grouped items, payments, and reviews by order before joining them to the orders table to avoid counting the same sale more than once.
 
 ### Analytical Master Datasets
 
 | Dataset | Granularity | Purpose |
 |---|---|---|
-| orders_master.csv | One row per order | Order-level business analysis |
-| order_items_master.csv | One row per order item | Product and seller analysis |
+| `orders_master.csv` | One row per order | Order-level business analysis |
+| `order_items_master.csv` | One row per order item | Product and seller analysis |
 
 ### Integration Techniques
 
@@ -186,42 +171,59 @@ Pandas, validated joins and pre-aggregation techniques.
 - Automated data quality checks
 - Analytical dataset export
 
--------------------
-
+---
 
 ## 🔍 Exploratory Data Analysis
 
-All 10 planned EDA steps have been completed.
+All 10 planned EDA steps are complete. The [EDA notebook](notebook/third_deta.ipynb) contains the code and results for each step.
 
-- [✓] Environment setup and library configuration
-- [✓] Data loading and initial inspection
-- [✓] Descriptive statistical analysis
-- [✓] Univariate analysis
-- [✓] Bivariate analysis
-- [✓] Multivariate, correlation and outlier analysis
-- [✓] Sales, product and seller performance analysis
-- [✓] Customer behavior and payment analysis
-- [✓] Delivery, geographical and satisfaction analysis
-- [✓] Key business findings and EDA summary
+- [✓] **Step 1 — Environment Setup and Library Configuration**  
+  I imported Pandas and NumPy to work with the data, then set up Matplotlib and Seaborn to create charts.
 
-----------------
+- [✓] **Step 2 — Data Loading and Initial Inspection**  
+  I loaded the order and item tables and checked their rows, columns, and data types. I used the order table to count orders and the item table to analyze products.
+
+- [✓] **Step 3 — Descriptive Statistical Analysis**  
+  I calculated the mean, median, minimum, and maximum to understand typical order values and delivery times. Comparing the mean with the median helped me see how large orders affected the average.
+
+- [✓] **Step 4 — Univariate Analysis**  
+  I examined one variable at a time. For example, I plotted delivery times to see how many orders arrived within different time ranges.
+
+- [✓] **Step 5 — Bivariate Analysis**  
+  I compared two variables at a time, such as delivery distance and delivery time, to see whether orders traveling farther usually took longer to arrive.
+
+- [✓] **Step 6 — Multivariate, Correlation, and Outlier Analysis**  
+  I compared review scores across distance groups and delivery statuses. I checked how strongly delivery time and review scores were related. I used the spread of the middle 50% of order values, called the interquartile range (IQR), to flag unusually large or small orders.
+
+- [✓] **Step 7 — Sales, Product, and Seller Performance Analysis**  
+  I grouped delivered orders by purchase month to find peak sales periods. I then ranked product categories and sellers by the value of the items sold.
+
+- [✓] **Step 8 — Customer Behavior and Payment Analysis**  
+  I used `customer_unique_id` to identify buyers who ordered more than once. I also compared the total amount paid through each payment method.
+
+- [✓] **Step 9 — Delivery, Geographical, and Customer Satisfaction Analysis**  
+  I compared sales across Brazilian states and grouped deliveries by whether they arrived early, on the promised date, or late. For each group, I calculated the share of reviewed orders with an average rating of at least 4 out of 5.
+
+- [✓] **Step 10 — Key Business Findings and EDA Summary**  
+  I summarized the results in one place. Sales peaked in November 2017, health and beauty led the product categories, and São Paulo led the states. I also reported the leading payment method, repeat buyer rate, late delivery rate, and number of unusual order values.
+
+---
 
 ## 📁 Processed Datasets
 
-After data cleaning and transformation, the following
-datasets have been exported to the processed folder:
+After data cleaning and transformation, the following datasets were exported to `data/processed/`.
 
 | File Name | Status |
-|---------|---|
-| cleaned_orders.csv | ✅ Completed |
-| cleaned_customers.csv | ✅ Completed |
-| cleaned_order_items.csv | ✅ Completed |
-| cleaned_order_payments.csv | ✅ Completed |
-| cleaned_order_reviews.csv | ✅ Completed |
-| cleaned_products.csv | ✅ Completed |
-| cleaned_sellers.csv | ✅ Completed |
-| cleaned_geolocation.csv | ✅ Completed |
-| cleaned_category_translation.csv | ✅ Completed |
+|---|---|
+| `cleaned_orders.csv` | ✅ Completed |
+| `cleaned_customers.csv` | ✅ Completed |
+| `cleaned_order_items.csv` | ✅ Completed |
+| `cleaned_order_payments.csv` | ✅ Completed |
+| `cleaned_order_reviews.csv` | ✅ Completed |
+| `cleaned_products.csv` | ✅ Completed |
+| `cleaned_sellers.csv` | ✅ Completed |
+| `cleaned_geolocation.csv` | ✅ Completed |
+| `cleaned_category_translation.csv` | ✅ Completed |
 
 ---
 
@@ -246,22 +248,51 @@ datasets have been exported to the processed folder:
 python_e-commerce_analysis/
 │
 ├── data/
-│   ├── raw/
+│   ├── raw/                                  # 9 original Olist CSV files
 │   └── processed/
+│       ├── cleaned_*.csv                     # 9 cleaned files listed above
+│       ├── orders_master.csv
+│       └── order_items_master.csv
 │
-├── notebooks/
-│   └── first_data_cleaning.ipynb
+├── notebook/
+│   ├── first_data_cleaning.ipynb
+│   ├── second_data_integration.ipynb
+│   ├── third_deta.ipynb
+│   ├── Business_calculation_Anaysis_Insights.ipynb
+│   └── fifth_data_visualization.ipynb
 │
 ├── outputs/
-│   ├── charts/
+│   ├── figures/
+│   │   ├── 01_monthly_sales_trend.png
+│   │   ├── 02_top_product_categories.png
+│   │   ├── 03_top_sellers.png
+│   │   ├── 04_customer_segmentation.png
+│   │   ├── 05_payment_methods.png
+│   │   ├── 06_delivery_performance.png
+│   │   ├── 07_customer_satisfaction.png
+│   │   └── 08_geographical_sales.png
+│   │
 │   └── reports_and_informations/
+│       ├── key_validation_report.csv
+│       ├── relationship_report.csv
+│       ├── referential_integrity_report.csv
+│       ├── financial_validation_report.csv
+│       ├── feature_validation_report.csv
+│       ├── orders_master_missing_values.csv
+│       ├── order_items_master_missing_values.csv
+│       ├── final_validation_report.csv
+│       ├── business_report.md
+│       └── business_report.html
 │
 ├── src/
+│   └── business_report.py
 │
 ├── .gitignore
 ├── requirements.txt
 └── README.md
 ```
+
+The visualization notebook saves charts in `outputs/charts/` when it is a folder. If a file named `charts` already exists, the notebook uses `outputs/figures/` as shown above.
 
 ---
 
@@ -269,19 +300,19 @@ python_e-commerce_analysis/
 
 ### 1. Clone the repository
 
-```bash
+```powershell
 git clone https://github.com/nikhilkumar0847/python-ecommerce-analysis.git
 ```
 
 ### 2. Navigate to the cloned project directory
 
-```bash
-cd python-ecommerce-analysis
+```powershell
+Set-Location python-ecommerce-analysis
 ```
 
 ### 3. Create a virtual environment
 
-```bash
+```powershell
 python -m venv .venv
 ```
 
@@ -293,33 +324,33 @@ python -m venv .venv
 
 ### 5. Install project dependencies
 
-```bash
-pip install -r requirements.txt
+```powershell
+python -m pip install -r requirements.txt
 ```
 
 ### 6. Download the dataset
 
-Download the original Olist dataset from Kaggle and
-place the nine CSV files inside:
-
-data/raw/
-
-Create data/processed/ if it does not already exist.
+Download the original Olist dataset from Kaggle and place the nine CSV files inside `data/raw/`. Create `data/processed/` if it does not already exist.
 
 ### 7. Launch Jupyter Notebook
 
-```bash
+```powershell
 jupyter notebook
 ```
 
-Open first_data_cleaning.ipynb and execute the cells
-sequentially to generate the processed datasets.
+Open the five files in `notebook/` in the order shown in the project structure. Run each notebook from top to bottom using the `.venv` kernel.
+
+To generate the HTML and Markdown reports, run the following command from the project root with the virtual environment active.
+
+```powershell
+python .\src\business_report.py
+```
 
 ---
 
-## 📈 Upcoming Business Analysis
+## 📈 Business Analysis
 
-The upcoming analytical stages will focus on:
+The completed analysis covers the following areas.
 
 - Sales and order performance
 - Monthly and yearly sales trends
@@ -333,5 +364,3 @@ The upcoming analytical stages will focus on:
 - Geographical sales distribution
 - Business KPI development
 - Actionable business recommendations
-
-------------------------------------------------
